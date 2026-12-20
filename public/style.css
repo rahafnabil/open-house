@@ -10,7 +10,7 @@ html {
     --surface: #ffffff;
     --text: #2d4654;
     --border: #a2e3c4;
-    --danger: #9b2226;
+    --danger: #9f2226;
 }
 
 /* General styles */
@@ -119,4 +119,11 @@ button:hover, .button:hover {
 nav button {
     background: var(--surface);
     color: var(--primary);
+}
+
+.alert {
+    color: var(--danger);
+    border: 1px solid var(--danger);
+    padding: 1rem;
+    border-radius: 0.5rem;
 }
