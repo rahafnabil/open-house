@@ -1,17 +1,15 @@
 <%- include('./partials/head') %>
 <body>
+    <%- include('./partials/nav') %>
 
-    <% if (user) { %>
-        <h1>Welcome to the app, <%= user.username %></h1>
-        <form action="/auth/signout?_method=DELETE" method="POST">
-            <button type="submit">Sign Out</button>
-        </form>
-        <p><a href="/dashboard">View Dashboard</a></p>
-    <% } else { %>
-        <h1>Welcome to the app!</h1>
-        <a href="/auth/signup/">Sign Up</a>
-        <a href="/auth/signin">Sign In</a>
-    <% } %>
+    <main>
+        <% if (user) { %>
+            <h1>Welcome, <%= user.username %>!</h1>
+        <% } else { %>
+            <h1>Welcome to Open House!</h1>
+        <% } %>
 
+        <p>Find your next home.</p>
+    </main>
 </body>
 </html>
